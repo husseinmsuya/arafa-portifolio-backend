@@ -1,0 +1,6 @@
+flask
+flask-cors
+resend
+python-dotenv
+gunicorn
+requests
